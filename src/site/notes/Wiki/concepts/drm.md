@@ -1,7 +1,6 @@
 ---
-{"dg-publish":true,"permalink":"/wiki/concepts/drm/","title":"DRM (Digital Rights Management)","tags":["concept","research","source-type"],"created":"1970-01-01T07:30:00.000+07:30","updated":"2026-08-10T23:33:21.537+08:00","dg-note-properties":{"title":"DRM (Digital Rights Management)","created":"2026-08-10","updated":"2026-08-10","type":"concept","tags":["concept","research","source-type"],"sources":["raw/articles/drm-games-2026.md"],"confidence":"high"}}
+{"dg-publish":true,"permalink":"/wiki/concepts/drm/","title":"DRM (Digital Rights Management)","tags":["concept","research","source-type"],"created":"2026-08-10T00:00:00.000+08:00","updated":"2026-08-10T00:00:00.000+08:00","dg-note-properties":{"title":"DRM (Digital Rights Management)","created":"2026-08-10T00:00:00.000+08:00","updated":"2026-08-10T00:00:00.000+08:00","type":"concept","tags":["concept","research","source-type"],"sources":["raw/articles/drm-games-2026.md"],"confidence":"high"}}
 ---
-
 # DRM (Digital Rights Management)
 
 ## Definition
@@ -28,8 +27,9 @@ installers.
 ## Why it matters here
 Relevant to buying decisions (which store to buy from) and to Linux/Proton
 playability — DRM is a big factor in whether games run on the Steam Deck /
-Linux setups Zaf uses.
+Linux setups I use.
 
 ## Related
 - [[Wiki/concepts/print-on-demand\|print-on-demand]] — another digital-distribution control point (different
   domain, same "who controls the bits" question)
+- drm-free games

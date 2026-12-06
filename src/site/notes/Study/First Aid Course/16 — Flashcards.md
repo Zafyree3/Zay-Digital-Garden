@@ -1,7 +1,6 @@
 ---
-{"dg-publish": true, "permalink": "/study/first-aid-course/16-flashcards/", "title": "First Aid Course — Flashcards", "tags": ["card/first-aid", "flashcards"], "created": "2026-09-09T21:53:12.000+08:00", "updated": "2026-09-09T21:53:12.000+08:00", "dg-note-properties": {"title": "First Aid Course — Flashcards", "tags": ["card/first-aid", "private", "flashcards"], "status": "in-progress", "topic": ["[[First Aid]]"], "created": "2026-09-09T21:53:12", "updated": "2026-09-09T21:53:12"}}
+{"dg-publish":true,"permalink":"/study/first-aid-course/16-flashcards/","title":"First Aid Course — Flashcards","tags":["card/first-aid","flashcards"],"created":"2026-09-09T21:53:12.000+08:00","updated":"2026-09-09T21:53:12.000+08:00","dg-note-properties":{"title":"First Aid Course — Flashcards","tags":["card/first-aid","flashcards"],"status":"in-progress","topic":["[[First Aid]]"],"created":"2026-09-09T21:53:12.000+08:00","updated":"2026-09-09T21:53:12.000+08:00"}}
 ---
-
 # First Aid Course — Flashcards
 
 #flashcards
@@ -21,6 +20,7 @@ What injuries does each mechanism suggest: fall from height, ejection from a veh
 What are the six steps of the primary survey, in order?::Danger; Response; Shout for help; AED; Breathing; CPR
 For trained healthcare professionals, what sequence replaces the basic primary survey?::Rescue scene evaluation; Airway and C-spine; Breathing; Circulation; Disability (neurological); Exposure and Environment
 When is the secondary survey performed, and what happens to the information collected?::It is performed after the primary survey when the casualty's life is not in immediate danger, and the information is passed on to the paramedics taking over care
+<!--SR:!2026-11-25,0,230-->
 What does SAMPLE stand for in history taking?::Signs and symptoms; Allergies; Medication; Past history; Last meal; Events/Environment
 What does DOTAS stand for in the head-to-toe examination?::Deformity; Open wounds; Tenderness; Abnormal sensation; Swelling
 Name the vital signs checked in the secondary survey.::Pulse rate; breathing rate; skin color (flushed, cyanosis, paleness, jaundice, bruising, clammy); body temperature; blood pressure; blood oxygen saturation
@@ -85,6 +85,7 @@ List the signs of significant blood loss.::Rapid pulse, low blood pressure, pale
 Give the first aid steps for external bleeding.::Apply direct pressure with gloved hands and place a clean dressing over the wound as soon as possible; apply a bulky pad extending beyond the wound edges and bandage firmly, adding another bandage on top if bleeding continues; do not disturb pads or bandages once bleeding is controlled
 Give the first aid steps for internal bleeding.::Call SCDF at 995; perform primary and secondary survey; lay the casualty down and raise the legs above the level of the heart unless there is a lower-limb fracture, pelvis injury or spinal injury; loosen tight clothing and give nothing by mouth; commence CPR and use an AED if not breathing; reassure and do not leave unattended; monitor and record vital signs
 Match each wound type to its key first aid rule.::Abrasions — flush with sterile water once bleeding stops; lacerations — jagged edges, may bleed moderately to heavily; incisions — clean-edged, may hide damage to tendons, nerves or vessels; amputations — control bleeding first, preserve the part with an ice pack but never let it touch ice directly; punctures — do not remove any embedded object, apply pressure around it if bleeding is severe
+<!--SR:!2026-11-25,0,230-->
 Give the first aid for nosebleeds, bee stings, snake bites and jellyfish stings.::Nosebleeds — apply pressure at the soft part of the nose for about 10 minutes; bee stings — scrape out the stinger, wash with soap and water, apply ice, and seek immediate care for allergic reactions or multiple stings; snake bites — treat as life-threatening, call SCDF 995, remove constricting accessories, keep the area below heart level, keep the casualty calm and photograph the snake if safe; jellyfish stings — call SCDF 995, pour vinegar or sea water over the site for at least 30 seconds, and immerse in hot water for 10–20 minutes for pain
 What is the difference between a dressing and a bandage?::A dressing is a sterile material applied directly to the wound to protect it, absorb fluids and aid healing; a bandage secures the dressing in place, adds support and helps maintain pressure
 Name the types of dressings and bandages.::Dressings — gauze, non-adherent, hydrocolloid, foam, transparent film and hydrogel; bandages — roller (crepe and gauze roller), triangular, tubular, elastic (compression) and adhesive
@@ -110,7 +111,7 @@ State the principles of splinting.::Identify the fracture site and stop bleeding
 Give the steps for applying a splint.::Prepare a rigid material with padding; keep the limb in a natural position without realigning displaced bones; place soft padding between splint and skin; position the splint extending beyond the injury on both sides; secure firmly but not so tight as to restrict blood flow; check skin below for warmth, color and sensation
 What are sprains, strains, contusions and tendinitis, and their common sites?::Sprains injure a ligament (common in ankle, wrist, knee); strains injure a muscle or tendon from overstretching or tearing (common in back, hamstrings, shoulder); contusions are bruises from direct impact; tendinitis is tendon inflammation from repetitive motion (common at elbow/tennis elbow, shoulder, wrist, Achilles)
 What does P.R.I.C.E. stand for in soft tissue injury first aid?::Protect the area from further damage; Rest by avoiding worsening activities; Ice for 15–20 minutes every few hours for the first 48 hours; Compression with a bandage to control swelling; Elevation of the area above heart level to reduce swelling
-- **What I did:** Read all 5 course notes in full from `/home/zayzaf/Documents/Obsidian/Zaf's PKM/Study/First Aid Course/` (paths with apostrophe + em dashes resolved fine), checked the `study-note-capture` skill for vault conventions, then distilled each note into exam-style `Q::A::` flashcards.
+- **What I did:** Read all 5 course notes in full from the vault's `Study/First Aid Course/` folder, checked the study-note conventions, then distilled each note into exam-style `Q::A::` flashcards.
 
 ## 06 — Burn Injuries
 
@@ -202,6 +203,7 @@ What does the WMG mnemonic for AED dangers stand for?::Water, Metal, Gases (flam
 Why should an AED not be used on a casualty with a wet chest?::Water is a good conductor and electricity takes the path of least resistance, so the shock would travel through the water instead of through the heart muscle
 Why should an AED not be used where flammable gases have built up?::The sparks generated pose a risk of explosion and fire
 Where must AED pads be placed relative to a pacemaker on the right side of the chest?::At least four fingers' breadth away from the device
+<!--SR:!2026-11-26,1,230-->
 What chest preparation is needed before applying AED pads?::Expose the chest; shave excessive chest hair if it interferes with pad placement; move metallic jewelry such as necklaces and chains away from the pads; remove medicated patches or monitoring electrodes that interfere; dry a wet or sweaty chest with a cloth
 Where are AED pads placed on an adult?::One pad on the right side of the chest just below the collarbone, and the other pad just below and to the left of the left nipple
 How are AED pads placed on an infant or child?::Anterior-posterior or anterior-anterior, making sure the pads are not touching each other and are at least 2 cm apart
@@ -224,6 +226,7 @@ After successful resuscitation (return of spontaneous breathing and circulation)
 What should you do while waiting for SCDF paramedics to arrive?::Provide assurances to the casualty (if conscious) and family members according to RMG Service Standards, take the initiative to find out the casualty's medical history, and reassure them to reduce anxiety, fear or panic; bystanders may also need assurance that the situation is under control
 According to what standards should assurances be given to the casualty and family?::RMG Service Standards
 What questions may paramedics ask when they take over the casualty?::The time of collapse, whether an AED was used and how many shocks were given, and any previous medical history (if known)
+<!--SR:!2026-11-25,0,230-->
 Why should you reassure the casualty and family members after an incident?::To reduce their anxiety, fear or panic
 
 ## 14 — Road Traffic Accident (RTA)
@@ -232,6 +235,7 @@ What is a road traffic accident (RTA)?::A motor vehicle accident in which one or
 What does the ABCDE mnemonic stand for in RTA first aid?::Airway (with C-spine), Breathing, Circulation, Disability, Exposure
 What do you Look and Listen for when assessing Airway with C-spine in an RTA casualty?::Look without moving the casualty for obvious injuries to the neck and spine, noting that facial trauma, facial burns and haemorrhage may cause airway compromise; listen to how they sound, i.e. whether they can talk normally or have a hoarse voice or stridor
 What is cyanosis?::Bluish discoloration of the extremities or lips
+<!--SR:!2026-11-25,0,230-->
 What is pneumothorax?::A condition where air enters the chest cavity, preventing proper expansion of the lung on the affected side and leading to uneven chest movements
 What is flail chest?::A condition where multiple ribs located next to each other are fractured in two or more places, making the chest wall unstable and interfering with breathing
 What is the rule regarding penetrating objects in external bleeding?::Do not remove any penetrating objects

@@ -1,7 +1,6 @@
 ---
-{"dg-publish":true,"permalink":"/wiki/concepts/print-on-demand/","title":"Print-on-Demand (POD)","tags":["concept","business","tool"],"created":"1970-01-01T07:30:00.000+07:30","updated":"2026-08-10T23:33:21.537+08:00","dg-note-properties":{"title":"Print-on-Demand (POD)","created":"2026-08-10","updated":"2026-08-10","type":"concept","tags":["concept","business","tool"],"sources":["raw/articles/pod-shirt-business-2026.md"],"confidence":"high"}}
+{"dg-publish":true,"permalink":"/wiki/concepts/print-on-demand/","title":"Print-on-Demand (POD)","tags":["concept","business","tool"],"created":"2026-08-10T00:00:00.000+08:00","updated":"2026-08-10T00:00:00.000+08:00","dg-note-properties":{"title":"Print-on-Demand (POD)","created":"2026-08-10T00:00:00.000+08:00","updated":"2026-08-10T00:00:00.000+08:00","type":"concept","tags":["concept","business","tool"],"sources":["raw/articles/pod-shirt-business-2026.md"],"confidence":"high"}}
 ---
-
 # Print-on-Demand (POD)
 
 ## Definition
@@ -24,7 +23,7 @@ traditional manufacturing.
 - Local per-piece printing: SGD 23–41/tee at [[Wiki/entities/cottony\|cottony]]
 
 ## Why it matters here
-Zaf's shirt business is POD-first (no bulk). The model pairs naturally with
+The shirt venture is POD-first (no bulk). The model pairs naturally with
 AI-assisted design and marketing — a thread to [[Wiki/concepts/agentic-ai\|agentic-ai]].
 
 ## Related

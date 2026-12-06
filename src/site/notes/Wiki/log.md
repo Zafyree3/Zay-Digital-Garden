@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/wiki/log/","title":"Wiki Log","tags":["wiki","log","system"],"created":"2026-08-10T00:00:00.000+08:00","updated":"2026-11-25T00:00:00.000+08:00","dg-note-properties":{"title":"Wiki Log","type":"reference","tags":["wiki","log","system"],"created":"2026-08-10T00:00:00.000+08:00","updated":"2026-11-25T00:00:00.000+08:00"}}
+{"dg-publish":true,"permalink":"/wiki/log/","title":"Wiki Log","tags":["wiki","log","system"],"created":"2026-08-10T00:00:00.000+08:00","updated":"2026-12-06T00:00:00.000+08:00","dg-note-properties":{"title":"Wiki Log","type":"reference","tags":["wiki","log","system"],"created":"2026-08-10T00:00:00.000+08:00","updated":"2026-12-06T00:00:00.000+08:00"}}
 ---
 # Wiki Log
 
@@ -15,9 +15,9 @@
 > comparisons pages) may be described normally.
 
 ## [2026-08-10] create | Wiki initialized
-- Domain: Zaf's personal knowledge (projects, AI/agent stack, research)
+- Domain: personal knowledge (projects, AI/agent stack, research)
 - Structure: SCHEMA.md, index.md, log.md, raw/, entities/, concepts/, comparisons/, queries/
-- Located at Zaf's PKM/Wiki/ inside the Obsidian vault; WIKI_PATH set in ~/.hermes/.env
+- Located at `Wiki/` inside the Obsidian vault; WIKI_PATH set in the agent's env file
 
 ## [2026-08-10] ingest | POD / print-on-demand research
 - raw: raw/articles/pod-shirt-business-2026.md
@@ -29,7 +29,7 @@
 - created: concepts/drm.md
 
 ## [2026-08-10] create | agentic-ai concept
-- concepts/agentic-ai.md — frames Zaf's Hermes/Ollama stack as an agentic system
+- concepts/agentic-ai.md — frames the Hermes/Ollama stack as an agentic system
 
 ## [2026-08-10] create | AI stack entities
 - entities/ollama.md, entities/hermes-agent.md — the agentic stack documented
@@ -210,7 +210,7 @@
   lifetime Pass now US$749.99) — Jellyfin/Kavita are separate containers, no overlap.
 
 ## [2026-11-07] update | Reading-server comparison — sync-mode correction
-- **Correction (Zaf caught it):** the X4 Pro ⇄ Pixel sync works on **FILENAME** matching
+- **Correction (caught in review):** the X4 Pro ⇄ Pixel sync works on **FILENAME** matching
   (`MD5(filename)`), the firmware default (`primaryMatchMethod(DocumentMatchMethod::FILENAME)`),
   NOT content hashing. That is why optimised (X4) and master (Pixel) files stay in sync.
 - Therefore Kavita/Komga — which generate their own **content** hashes — cannot serve that
@@ -246,6 +246,15 @@
   transform (JSON frontmatter, slugified permalinks, root-relative wikilinks) with a
   link-resolution check that fails the run on any dead target.
 
+## [2026-11-25] create | 1 private comparison note (container management UIs)
+- scope: what a container manager is, the source-of-truth trap, and the state of the
+  field (the incumbent, the current favourite, and the minimal options)
+- verified from primary sources: the vendor's own blog for the licensing change, and
+  the projects' own repos and sites for footprint, licence and install shape
+- decision recorded: **not adopting one on a single host** — compose-in-git stays the
+  source of truth; revisit when the mini PC gives a second host
+- index updated (53 pages); cross-linked from the home-server plan
+
 ## [2026-11-25] reconcile | Garden drift: flags vs what is live
 - Audited every `dg-publish: true` flag against the garden repo. Two directions found.
 - **Flagged but not live (10)** — published: the First Aid entity set (cpr, aed,
@@ -263,3 +272,67 @@
   a proper published flag.
 - `~/hermes-pipelines/garden-publish/reconcile.py` — repeatable audit: flags vs live,
   plus every dead wikilink in the garden.
+
+## [2026-12-04] create | backtesting validation methodology
+- 1 raw source capture (vendor guide, unpaid/parked) + 1 concept page on
+  backtest validation; both unpublished (kept out of the garden)
+- Substance: bias list, win-rate-vs-R:R trap, multiple-testing correction,
+  verified freqtrade tooling for look-ahead + recursive analysis
+- Status: parked — build the gate harness when the next strategy family is tested
+
+## [2026-12-04] ingest | backtest validation — primary sources + working implementation
+- 3 peer-reviewed paper captures (deflated Sharpe, PBO/CSCV, Arnott-Harvey-
+  Markowitz protocol) + 1 framework-doc capture (freqtrade's own assumptions)
+- updated the related private concept page from "parked" to BUILT: the
+  industry-consensus-vs-contested table, the E[max SR] arithmetic, and the
+  gate's own result on 18 stored variants (REJECT: DSR 0.000, luck ceiling
+  SR_ann +1.95, PBO 0.30, trend family the only viable R:R geometry)
+- Code lives OUTSIDE the vault: ~/hermes-pipelines/backtest-gate/
+- That concept page and its sources both stay private (kept out of the garden)
+
+## [2026-12-04] update | cost realism added to the validation gate
+- `btgate/costs.py`: measures the stop-exit gap a backtest forgives, charges it
+  under as_modelled / realistic / worst_case, and audits commission vs slippage
+- measured on 18 stored variants (28,720 trades): commission 48% of the reported
+  loss + uncharged stop slippage 32% → ~61% of the true loss is transaction cost
+- 9 new unit assertions (long/short gaps, no double-count, monotone scenarios)
+
+## [2026-12-04] update | fee viability as a first-class gate check
+- `btgate/fees.py` + `--fee-sweep`: break-even fee per side (f*) and net P&L at
+  taker-spot / perp-taker / perp-maker levels for any result set
+- Verified Bybit VIP0: spot maker = taker 0.100% (no maker discount on spot);
+  perp taker 0.055% / maker 0.020%. Binance spot + BNB 0.075%.
+- 22 of 32 tested variants lose money even at zero fee; the fee lever only
+  rescues the other 10. Perps over spot multiplies VWAP-4h net 4.6x.
+
+## [2026-12-06] lint | vault housekeeping — links, index, dashboard
+- Wiki index brought back to complete: 7 pages were never listed under their type
+  (3 concepts, 4 how-tos, two of them private). Total pages now 62.
+- Unresolved wikilinks 1 → 0: a tool name had been written as a live link; a template
+  placeholder did the same. The link checker now also ignores inline-code examples,
+  which were 2 permanent false positives.
+- Home dashboard gained a Projects panel (20 project notes had no index at all) and the
+  one live-list note that had no inbound link is now reachable from it.
+- One published page pointed at a private sibling; degraded to plain text, so the garden
+  is back to 0 dead links.
+- Orphans 28 → 27; everything left is by design (templates, daily notes, structural files).
+
+## [2026-12-06] create | published 6 notes to the digital garden
+- Comparisons: e-reader firmware options, reading servers (Kavita vs Komga), container managers.
+- How-to: reading manga on the X4.
+- Reference: shorthand (Teeline & Gregg), SG film developing & scanning labs.
+- Redacted before publishing: owner name in prose, one absolute media path, and links to
+  five private notes (degraded to plain text). All 6 verified live (HTTP 200 + body text).
+- Published set 63 → 69. Local and live link checks: 0 dead links.
+
+## [2026-12-06] create | three new public notes distilled from private working notes
+- `remote-access-without-open-ports` — from the private Tailscale working note; keeps the
+  userspace-no-root route, the bind-to-overlay-address rule and the traps, drops the
+  account name, absolute paths and the dashboard port.
+- `one-person-tool-stack` — from the private Tools hub; layers + the two-rule adoption test,
+  without the machine inventory.
+- `reading-server-runbook` — net-new: the reading server in buildable order (compose shape,
+  device account, seven-step verification, three failure modes). The existing concept note
+  argues the design; this one is the recipe.
+- Cross-linked the self-hosting set both ways; the two private source notes now point at
+  their public counterparts. Published set 69 → 72. All three verified live (200 + body).

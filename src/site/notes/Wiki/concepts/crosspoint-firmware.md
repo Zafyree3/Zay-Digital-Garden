@@ -1,7 +1,6 @@
 ---
-{"dg-publish":true,"permalink":"/wiki/concepts/crosspoint-firmware/","title":"CrossPoint Firmware","tags":["concept","tool","source-type"],"created":"1970-01-01T07:30:00.000+07:30","updated":"2026-08-10T23:59:42.627+08:00","dg-note-properties":{"title":"CrossPoint Firmware","created":"2026-08-10","updated":"2026-08-10","type":"concept","tags":["concept","tool","source-type"],"sources":["raw/articles/crosspoint-firmware-2026.md"],"confidence":"high"}}
+{"dg-publish":true,"permalink":"/wiki/concepts/crosspoint-firmware/","title":"CrossPoint Firmware","tags":["concept","tool","source-type"],"created":"2026-08-10T00:00:00.000+08:00","updated":"2026-08-10T00:00:00.000+08:00","dg-note-properties":{"title":"CrossPoint Firmware","created":"2026-08-10T00:00:00.000+08:00","updated":"2026-08-10T00:00:00.000+08:00","type":"concept","tags":["concept","tool","source-type"],"sources":["raw/articles/crosspoint-firmware-2026.md"],"confidence":"high"}}
 ---
-
 # CrossPoint Firmware
 
 ## Definition
@@ -34,7 +33,7 @@ software) — or esptool CLI. Revert via the same tools.
   confirmed; Pro is the same-generation refresh).
 
 ## Why it matters here
-Zaf owns an [[Wiki/entities/xteink-x4-pro\|xteink-x4-pro]] — this is the upgrade path that makes it a
+I own an [[Wiki/entities/xteink-x4-pro\|xteink-x4-pro]] — this is the upgrade path that makes it a
 proper reading device, and a great example of the open-vs-locked debate in
 [[Wiki/concepts/drm\|drm]].
 
