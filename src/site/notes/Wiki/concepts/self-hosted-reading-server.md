@@ -71,6 +71,7 @@ not as the source of truth.
   quickly, and the masters stay untouched for everything else.
 
 ## Related
+- [[Wiki/concepts/reading-server-runbook\|The reading-server runbook]] — the buildable version of this page
 - [[Wiki/entities/xteink-x4-pro\|XTEINK X4 Pro]] — the e-ink reader this feeds
 - [[Wiki/concepts/crosspoint-firmware\|CrossPoint firmware]] — the open-source firmware on that device
 - [[Wiki/concepts/home-services-stack\|What I self-host]] — where this fits in the rest of the house

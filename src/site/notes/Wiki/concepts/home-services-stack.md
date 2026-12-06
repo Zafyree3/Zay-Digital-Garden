@@ -44,6 +44,9 @@ which is the distinction worth keeping straight.
 
 ## Related
 - [[Wiki/concepts/self-hosted-reading-server\|A self-hosted reading server]] — the reading server in detail
+- [[Wiki/concepts/reading-server-runbook\|The reading-server runbook]] — the same server, in buildable order
+- [[Wiki/concepts/remote-access-without-open-ports\|Reaching a home service]] — how rule 1 is actually implemented
+- [[Wiki/concepts/one-person-tool-stack\|A one-person tool stack]] — how the tools were chosen
 - [[Wiki/concepts/homelab-to-cloud\|Homelab → cloud]] — the same jobs, renamed, when rented by the hour
 - [[Wiki/entities/ollama\|ollama]] · [[Wiki/entities/hermes-agent\|hermes-agent]] — the local AI stack
 - [[Wiki/entities/xteink-x4-pro\|XTEINK X4 Pro]] — the device the book server feeds
